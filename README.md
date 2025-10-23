@@ -1,13 +1,11 @@
-# Planner+ (minimal)
+Planner+
 
-Quick demo Flutter app implementing basic requirements: tasks CRUD, Hive storage, simple sync, theme toggle persisted, search, filters.
+Минимальное Flutter-приложение: задачи CRUD, Hive-хранение, синхронизация, поиск, фильтры, переключение темы с сохранением.
 
-## Run
-1. Install Flutter SDK
-2. `flutter pub get`
-3. `flutter run` (device/emulator)
+Запуск:
 
-## Demo
-- Offline mode: disable network, create/edit tasks → persist locally
-- Sync: enable network, press Sync → POST to backend
-- Theme toggle persists across restarts
+flutter pub get
+
+flutter run
+
+Функции: оффлайн/онлайн, синхронизация, тема сохраняется.
